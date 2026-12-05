@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6f0">
+  <meta name="description" content="HyunJung Kwak: marketing, consumer research, market intelligence, brand and product planning, campaign concepts and evidence-led customer decision support.">
+  <title>HyunJung Kwak | Marketing Intelligence &amp; Strategy | V4.0</title>
+  <style>
+    :root{--bg:#f9f6f0;--paper:#fffefa;--ink:#282b2c;--muted:#656768;--stroke:#dedbd3;--pine:#174c4a;--pine-soft:#e5eeea;--sienna:#985e43;--sand:#f3e8dc;--radius:18px;--max:1150px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b16c42;outline-offset:4px}
+    ::selection{background:#d7e8df}
+    .wrap{max-width:var(--max);padding:0 28px;margin:0 auto}
+    .skip{position:absolute;top:-90px;left:12px;z-index:20;background:var(--ink);color:white;padding:10px}
+    .skip:focus{top:10px}
+    .topbar{border-bottom:1px solid var(--stroke);background:rgba(249,246,240,.94);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}
+    .nav{min-height:75px;display:flex;justify-content:space-between;align-items:center;gap:22px}
+    .signature{display:flex;flex-direction:column;text-decoration:none;line-height:1.3}
+    .signature strong{font-size:15px;letter-spacing:.045em}
+    .signature small{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+    .links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+    .links a{font-size:12px;font-weight:700;text-decoration:none}
+    .links a:hover{color:var(--pine)}
+    .version{font-size:11px;padding:5px 11px;border:1px solid #bac7c1;border-radius:99px;color:var(--pine);font-weight:800;white-space:nowrap}
+    .eyebrow{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--pine);font-weight:800}
+    .hero{padding:90px 0 75px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.6fr);gap:60px;align-items:center}
+    .hero h1{font:400 clamp(43px,6vw,77px)/1.055 Georgia,"Times New Roman",serif;letter-spacing:-.05em;margin:17px 0 24px;max-width:810px}
+    .hero h1 em{font-style:italic;color:var(--pine)}
+    .lead{color:#555b5c;font-size:17px;line-height:1.75;max-width:680px}
+    .actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:11px 17px;border-radius:9px;border:1px solid var(--pine);background:var(--pine);color:white;text-decoration:none;font-size:12px;font-weight:800;transition:transform .2s,background .2s}
+    .button:hover{transform:translateY(-2px);background:#23625d}
+    .button.secondary{color:var(--pine);background:transparent}
+    .button.secondary:hover{background:var(--pine-soft)}
+    .hero-note{border:1px solid #d4d2c8;background:#f0eee7;border-radius:var(--radius);padding:30px 27px;position:relative}
+    .hero-note:before{content:"";position:absolute;top:22px;right:22px;width:54px;height:54px;border:1px solid #c0c8be;border-radius:50%}
+    .hero-note p{font:400 25px/1.36 Georgia,serif;margin:20px 0 25px;position:relative;max-width:260px}
+    .hero-note ul{list-style:none;margin:0;padding:0;border-top:1px solid #d6d2c7}
+    .hero-note li{padding:11px 0;border-bottom:1px solid #d6d2c7;font-size:12px;color:#55605c}
+    .hero-note li strong{color:var(--pine);display:block;font-size:12px}
+    .section{padding:74px 0;border-top:1px solid var(--stroke)}
+    .section-heading{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start;margin-bottom:33px}
+    .section-heading h2{font:400 clamp(31px,4vw,48px)/1.17 Georgia,serif;letter-spacing:-.035em;margin:0 0 10px}
+    .section-heading p{margin:0;color:var(--muted);max-width:690px;font-size:14px}
+    .overline{font-size:11px;color:var(--sienna);letter-spacing:.16em;text-transform:uppercase;font-weight:800;padding-top:9px}
+    .claimstrip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 28px}
+    .claim{border:1px solid var(--stroke);border-radius:13px;background:var(--paper);padding:17px 19px}
+    .claim b{display:block;color:var(--pine);font-size:12px;margin-bottom:5px}
+    .claim span{font-size:12px;color:var(--muted);line-height:1.55;display:block}
+    .featured{display:grid;gap:20px}
+    .case{background:var(--paper);border:1px solid var(--stroke);border-radius:var(--radius);overflow:hidden;box-shadow:0 13px 40px rgba(27,40,37,.025)}
+    .case-main{display:grid;grid-template-columns:37% 1fr}
+    .case-side{background:#e8eee8;padding:32px 31px;border-right:1px solid #d9e2d9;display:flex;flex-direction:column;justify-content:space-between;gap:35px}
+    .case:nth-child(2) .case-side{background:#f0ece5;border-right-color:#e6dfd5}
+    .case:nth-child(3) .case-side{background:#f0e8e0;border-right-color:#e4d9cf}
+    .case-number{font:400 54px/1 Georgia,serif;color:#819d91;letter-spacing:-.08em}
+    .case:nth-child(2) .case-number{color:#a7a08f}
+    .case:nth-child(3) .case-number{color:#b49a81}
+    .case-side h3{font:400 30px/1.19 Georgia,serif;letter-spacing:-.03em;margin:18px 0 11px}
+    .case-side p{font-size:12px;color:#606763;margin:0}
+    .case-side .kind{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:#3c6760}
+    .case-body{padding:30px 35px}
+    .question{font:400 24px/1.3 Georgia,serif;letter-spacing:-.02em;margin:2px 0 24px}
+    .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 23px}
+    .evidence-grid h4{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--sienna);margin:0 0 7px}
+    .evidence-grid p{font-size:12px;color:#4e5756;margin:0}
+    .case-outcome{background:#f7f7f3;border-top:1px solid var(--stroke);padding:15px 35px;display:flex;gap:11px;align-items:start}
+    .case-outcome b{font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:var(--pine);white-space:nowrap;margin-top:3px}
+    .case-outcome p{font-size:12px;color:#5d6461;margin:0}
+    .inline-link{color:var(--pine);font-size:12px;font-weight:800;text-underline-offset:4px;text-decoration-thickness:1px}
+    .case-links{margin-top:23px;display:flex;flex-wrap:wrap;gap:14px}
+    .tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+    .tag{border:1px solid #cdd9d4;padding:4px 9px;border-radius:99px;font-size:10px;color:#31564f;font-weight:750;background:rgba(255,255,255,.46)}
+    .secondary-bg{background:#f2f0ea}
+    .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+    .smallcase{background:#fffefa;border:1px solid var(--stroke);border-radius:var(--radius);padding:27px 28px;display:flex;flex-direction:column;min-height:310px}
+    .smallcase h3{font:400 27px/1.25 Georgia,serif;margin:13px 0 14px;letter-spacing:-.027em}
+    .smallcase p{font-size:13px;color:#525a57;margin:0 0 12px}
+    .smallcase .meta{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--sienna)}
+    .smallcase .limit{margin-top:auto;padding-top:17px;border-top:1px solid var(--stroke);font-size:11px;color:#6a6a64}
+    .smallcase .project-link{margin:9px 0 15px}
+    .narrow{max-width:830px}
+    .teams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .team{border:1px solid var(--stroke);border-radius:15px;background:#fffefa;padding:24px}
+    .team h3{font:400 23px/1.22 Georgia,serif;margin:10px 0}
+    .team p{font-size:12px;color:var(--muted);margin:0 0 13px}
+    .team .my-role{color:#4a5752}
+    .team .boundary{border-top:1px solid var(--stroke);padding-top:13px;margin-top:19px;color:#716a60;font-size:11px}
+    .process{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:26px}
+    .phase{padding:20px 18px;background:#f7f7f2;border:1px solid var(--stroke);border-radius:12px;min-height:154px}
+    .phase span{color:var(--sienna);font:400 25px Georgia,serif}
+    .phase h3{margin:10px 0 7px;font-size:13px}
+    .phase p{font-size:11px;color:var(--muted);margin:0}
+    .career{display:grid;grid-template-columns:1fr 1fr;gap:23px}
+    .timeline{border-left:1px solid #c6c7bb;margin:17px 0 0 7px;padding:0 0 0 22px}
+    .job{position:relative;margin-bottom:29px}
+    .job:before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border:2px solid var(--pine);background:var(--bg);border-radius:50%}
+    .job b{font-size:13px;display:block}
+    .job time{font-size:11px;color:var(--sienna);display:block;margin:5px 0 8px}
+    .job p{font-size:12px;color:var(--muted);margin:0}
+    .academic-note{padding:27px;background:#e9eee9;border:1px solid #d3ded4;border-radius:var(--radius)}
+    .academic-note h3{font:400 25px Georgia,serif;margin:0 0 12px}
+    .academic-note p,.academic-note li{font-size:12px;color:#4f615b}
+    .academic-note ul{padding-left:17px}
+    .academic-note .course{border-top:1px solid #cad7d0;margin-top:18px;padding-top:15px}
+    details{border-top:1px solid var(--stroke);padding:16px 0}
+    details:last-child{border-bottom:1px solid var(--stroke)}
+    summary{cursor:pointer;font-size:14px;font-weight:800}
+    details p{font-size:12px;color:var(--muted);max-width:890px}
+    .contact{padding:67px 0;background:var(--pine);color:#fcfcf6}
+    .contact-inner{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}
+    .contact h2{font:400 clamp(31px,4vw,48px)/1.14 Georgia,serif;letter-spacing:-.035em;margin:12px 0}
+    .contact p{font-size:13px;color:#d9e9e0;max-width:640px}
+    .contact .button{background:#fffefa;color:var(--pine);border-color:#fffefa}
+    .contact .button:hover{background:#ebf1e8}
+    .footer{padding:25px 0 40px;font-size:11px;color:#74756f;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+    .footer a{text-underline-offset:3px}
+    @media(max-width:950px){.hero{gap:30px}.hero h1{font-size:clamp(42px,5vw,63px)}.section-heading{grid-template-columns:150px 1fr}.case-main{grid-template-columns:34% 1fr}.case-side,.case-body{padding:26px}.teams{grid-template-columns:1fr}.process{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:700px){.wrap{padding:0 18px}.topbar{position:static}.nav{min-height:0;padding:18px 0;align-items:flex-start}.links{gap:12px;justify-content:flex-end}.links a{font-size:11px}.links a:nth-child(3){display:none}.version{display:none}.hero{padding:54px 0 48px;grid-template-columns:1fr}.hero h1{font-size:clamp(42px,10vw,58px)}.lead{font-size:15px}.hero-note{padding:23px}.hero-note p{max-width:100%}.section{padding:52px 0}.section-heading{grid-template-columns:1fr;gap:4px}.claimstrip,.card-grid,.career{grid-template-columns:1fr}.case-main{grid-template-columns:1fr}.case-side{min-height:0;gap:8px;border-right:0;border-bottom:1px solid var(--stroke)}.case-side h3{margin-top:7px}.case-number{font-size:32px}.case-body{padding:25px}.evidence-grid{grid-template-columns:1fr}.case-outcome{padding:16px 25px;display:block}.case-outcome b{display:block;margin-bottom:6px}.smallcase{min-height:0}.process{grid-template-columns:1fr 1fr}.contact-inner{grid-template-columns:1fr}}
+    @media(max-width:390px){.links a:nth-child(2){display:none}.process{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+  
+:root{--bg:#f6f4ed;--paper:#fffefa;--pine:#174c42;--pine-soft:#e5eee5;--ink:#202f29;--muted:#56665e;--stroke:#d8ded4;--sienna:#946a48;--radius:20px}
+html{scroll-padding-top:90px}
+.hero.marketing-hero{grid-template-columns:1.12fr .88fr;gap:35px;padding-top:72px;padding-bottom:60px}
+.hero.marketing-hero h1{font-size:clamp(43px,5.5vw,74px);letter-spacing:-.045em}
+.evidence-studio{position:relative;min-height:370px;display:grid;place-items:center;isolation:isolate;perspective:1000px;background:radial-gradient(ellipse at 50% 55%,#d9e6d9 0,transparent 70%)}
+.studio-stack{position:relative;width:min(89%,360px);height:315px;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .22s ease-out}
+.studio-base{position:absolute;inset:40px 13px 26px;border:1px solid #b9c9bb;background:#dce6d8;border-radius:25px;transform:rotate(-12deg);box-shadow:12px 22px 0 #c1d0c0,16px 38px 34px #25433324}
+.studio-sheet{position:absolute;text-decoration:none;border:1px solid #becdbd;border-radius:15px;box-shadow:0 14px 26px #173c3322;padding:17px;display:flex;flex-direction:column;gap:8px;transition:transform .25s,box-shadow .25s;min-height:130px}
+.studio-sheet:hover,.studio-sheet:focus-visible{box-shadow:0 18px 35px #173c3344;transform:translateY(-8px) rotate(0deg);z-index:5}
+.studio-sheet small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.studio-sheet strong{font:400 24px/1.12 Georgia,serif;letter-spacing:-.03em}
+.studio-sheet span{font-size:11px;font-weight:650}
+.studio-sheet.one{width:74%;top:7px;left:0;background:#fffefa;transform:rotate(-8deg);z-index:1}
+.studio-sheet.two{width:66%;top:111px;right:0;background:#cce1ce;transform:rotate(8deg);z-index:2}
+.studio-sheet.three{width:80%;bottom:5px;left:3%;background:#174c42;color:#fff;transform:rotate(-4deg);min-height:74px;z-index:3;padding:13px 17px}
+.studio-sheet.three strong{font-size:19px}
+.studio-caption{font-size:10px;color:var(--muted);text-align:center;position:absolute;bottom:0}
+.evidence-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 auto 25px}
+.evidence-stat{background:var(--paper);border:1px solid var(--stroke);border-radius:14px;padding:19px}
+.evidence-stat strong{display:block;color:var(--pine);font:400 34px/1 Georgia,serif;margin-bottom:8px}
+.evidence-stat span{font-size:12px;line-height:1.45;color:var(--muted);display:block}
+.marketing-map{padding-top:42px}
+.market-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
+.market-card{grid-column:span 2;display:flex;flex-direction:column;border:1px solid var(--stroke);background:var(--paper);border-radius:18px;padding:23px;text-decoration:none;min-height:235px;position:relative;transition:transform .22s,box-shadow .22s,border-color .22s}
+.market-card:nth-child(4),.market-card:nth-child(5){grid-column:span 3;min-height:195px}
+.market-card:hover,.market-card:focus-visible{transform:translateY(-5px);box-shadow:0 15px 30px #173c3312;border-color:#91ab99}
+.market-card .num{font-size:11px;letter-spacing:.12em;color:var(--sienna);font-weight:800}
+.market-card h3{font:400 26px/1.15 Georgia,serif;margin:12px 0;color:var(--pine)}
+.market-card p{font-size:14px;margin:0 0 12px;color:var(--muted)}
+.market-card .case-list{font-size:12px;font-weight:700;margin-top:auto;padding-top:12px;border-top:1px solid var(--stroke);color:var(--pine)}
+.market-card .arrow{position:absolute;top:20px;right:20px;font-size:20px;color:var(--pine)}
+.market-card.featured{border-color:#6b9480;background:#e9f0e7}
+.track-switch{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 12px}
+.track-switch button,.print-button{cursor:pointer;font:700 13px/1.4 system-ui,sans-serif;background:var(--paper);color:var(--pine);border:1px solid #a8baad;border-radius:999px;padding:10px 16px}
+.track-switch button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+.track-hint{color:var(--muted);font-size:13px;min-height:21px}
+.cv-shell{border:1px solid var(--stroke);border-radius:20px;background:var(--paper);padding:28px}
+.cv-sheet{border:1px solid var(--stroke);padding:25px;border-radius:10px}
+.cv-sheet h3{font:400 31px/1.15 Georgia,serif;margin:0;color:var(--pine)}
+.cv-sheet h4{font-size:13px;letter-spacing:.09em;text-transform:uppercase;border-bottom:1px solid var(--stroke);padding-bottom:7px;margin:20px 0 9px;color:var(--pine)}
+.cv-sheet p,.cv-sheet li{font-size:14px;line-height:1.55}
+.cv-sheet ul{padding-left:19px;margin:8px 0}
+.cv-sheet .cv-role{font-size:13px;font-weight:800;margin-bottom:2px}
+.cv-sheet .cv-date{font-size:12px;color:var(--muted);margin-top:0}
+.cv-sheet .cv-sub{font-size:15px;color:var(--muted);margin:7px 0}
+.cv-controls{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:15px}
+.cv-controls .track-switch{margin:0}
+.cv-disclosure{font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+.role-case,.evidence-team{scroll-margin-top:90px}
+@media(max-width:850px){.hero.marketing-hero{grid-template-columns:1fr;gap:12px}.evidence-studio{min-height:350px}.market-card{grid-column:span 3}.market-card:nth-child(5){grid-column:span 6}.evidence-stat strong{font-size:29px}}
+@media(max-width:550px){.hero.marketing-hero{padding-top:40px;padding-bottom:36px}.hero.marketing-hero h1{font-size:44px}.evidence-studio{min-height:320px}.studio-stack{height:280px;width:88%}.studio-sheet strong{font-size:21px}.studio-sheet.two{top:95px}.evidence-stats{grid-template-columns:1fr;gap:8px}.evidence-stat{display:flex;align-items:center;gap:15px;padding:14px}.evidence-stat strong{min-width:72px;margin:0}.market-grid{grid-template-columns:1fr}.market-card,.market-card:nth-child(n){grid-column:1;min-height:0;padding:20px}.cv-shell,.cv-sheet{padding:15px}.links a:nth-child(n){display:inline}.nav{flex-wrap:wrap}.links{justify-content:flex-start}.studio-caption{bottom:-5px}}
+@media(prefers-reduced-motion:reduce){.studio-stack,.studio-sheet,.market-card{transition:none}.studio-stack{transform:none!important}}
+@media print{body.print-cv{background:white;color:black;font:10pt/1.4 Arial,sans-serif}body.print-cv .topbar,body.print-cv .skip,body.print-cv main> :not(#cv),body.print-cv footer,body.print-cv #cv>.wrap>.section-heading,body.print-cv .cv-controls,body.print-cv .cv-disclosure{display:none!important}body.print-cv #cv,body.print-cv #cv .wrap,body.print-cv .cv-shell,body.print-cv .cv-sheet{padding:0;border:0;background:white;max-width:none;margin:0}body.print-cv .cv-sheet h3{font-size:22pt}body.print-cv .cv-sheet h4{break-after:avoid}body.print-cv .cv-sheet p,body.print-cv .cv-sheet li{font-size:10pt}body.print-cv a{text-decoration:none;color:black}}
+
+</style>
+<style>
+/* V3.1: explicit company -> capability -> contribution -> detail -> outcome hierarchy */
+.role-stack{display:grid;gap:20px}
+.role-case{display:grid;grid-template-columns:310px minmax(0,1fr);background:var(--paper);border:1px solid var(--stroke);border-radius:var(--radius);overflow:hidden}
+.role-identity{background:#e6ede7;padding:29px;display:flex;flex-direction:column;align-items:flex-start;border-right:1px solid #d4dfd6}
+.role-case:nth-child(3n+2) .role-identity{background:#f0ebe3;border-right-color:#e6dfd4}
+.role-case:nth-child(3n) .role-identity{background:#f1e9e0;border-right-color:#e6dcd1}
+.case-index{font:400 39px/1 Georgia,serif;color:#8ca99c;margin-bottom:28px}
+.case-kind{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#51766c;font-size:10px}
+.role-identity h3{font:400 31px/1.15 Georgia,serif;letter-spacing:-.032em;margin:12px 0 12px}
+.role-context{font-size:12px;color:#5f6963;margin:0}
+.role-link{margin-top:auto;display:flex;flex-direction:column;gap:11px;padding-top:25px}
+.role-content{padding:28px 32px}
+.field-title{display:block;letter-spacing:.13em;text-transform:uppercase;font-size:10px;color:#986c52;font-weight:850;margin-bottom:9px}
+.case-block{margin-bottom:21px}
+.capability-list{display:flex;gap:7px;flex-wrap:wrap}
+.capability-list span{border-radius:99px;border:1px solid #bccfca;padding:5px 11px;background:#f5f9f5;color:#27534b;font-size:11px;font-weight:750}
+.capability-list.compact{margin:10px 0 23px}
+.main-contribution{font-size:15px;line-height:1.58;color:#35423e;font-weight:630;margin:0}
+.work-list{margin:0;padding-left:20px;display:grid;gap:6px}
+.work-list li{font-size:13px;line-height:1.62;color:#56615d;padding-left:2px}
+.outcome-panel{background:#eaf0e9;border-radius:11px;padding:17px 19px;margin-top:3px}
+.outcome-panel .field-title{color:#476b5d}
+.outcome-panel p{font-size:13px;color:#3b5148;margin:0}
+.scope-note{margin:15px 0 0;color:#73716c;font-size:11px;line-height:1.6}
+.scope-note strong{color:#62574c}
+.method-footnote{background:#f7f4ed;border:1px solid var(--stroke);border-radius:12px;padding:20px 22px;margin-top:18px;color:#665f54;font-size:12px;line-height:1.7}
+.evidence-team{display:flex;flex-direction:column;gap:10px;background:var(--paper)}
+.evidence-team h3{margin:1px 0 7px}
+.evidence-team .main-contribution{font-size:13px}
+.evidence-team details{padding:10px 0}
+.evidence-team details .work-list{padding-top:12px}
+.evidence-team .team-output{background:#edf2eb;border-radius:9px;padding:13px}
+.evidence-team .team-output p{font-size:12px;color:#455951;margin:0}
+.evidence-team .scope-note{margin-top:auto}
+.disclosure{margin-top:30px;background:#fffdf7;border:1px solid var(--stroke);border-radius:14px;padding:22px}
+.disclosure p{font-size:12px;color:#686863;line-height:1.7;margin:11px 0 0}
+.disclosure a{color:var(--pine)}
+@media(max-width:1050px){.role-case{grid-template-columns:255px minmax(0,1fr)}.role-identity{padding:25px}.role-content{padding:25px}.links{gap:14px}}
+@media(max-width:720px){.role-case{grid-template-columns:1fr}.role-identity{border-right:0!important;border-bottom:1px solid var(--stroke);padding:24px}.role-identity h3{font-size:27px}.case-index{margin-bottom:15px}.role-link{margin-top:0;padding-top:13px}.role-content{padding:23px}.links a:nth-child(3),.links a:nth-child(4),.links a:nth-child(5){display:none}.hero{padding-top:50px}.hero-note p{font-size:23px}}
+@media(max-width:420px){.links a:nth-child(2){display:none}}
+</style>
+<style>
+/* V3.2: restrained analytical takeaway and coursework separation */
+.interpretive{background:#f5f6f1;border:1px solid #dbe4d9;border-left:3px solid #709689;border-radius:11px;padding:15px 18px;margin:2px 0 17px}
+.interpretive .field-title{color:#43665a}
+.interpretive p{font-size:13px;line-height:1.65;color:#34493f;margin:0}
+.interpretive small{display:block;margin-top:9px;font-size:11px;line-height:1.5;color:#70796f}
+.research-streams{display:grid;gap:8px}
+.research-stream{border:1px solid var(--stroke);border-radius:10px;background:#fffcf7;padding:13px 15px}
+.research-stream-title{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px}
+.research-stream-title b{font-size:13px;color:#2c5048}
+.research-stream-title span{font-size:10px;color:#846c58;border:1px solid #e0d6c8;border-radius:99px;padding:3px 8px;white-space:nowrap}
+.research-stream p{font-size:12px;line-height:1.66;color:#58635f;margin:7px 0 0}
+.source-inline-note{font-size:11px;color:#73736b;line-height:1.7;margin:19px 0 0}
+.source-inline-note a{color:var(--pine)}
+@media(max-width:720px){.research-stream-title{align-items:flex-start}}
+</style>
+<style>
+/* Four team cases at two columns on desktop: preserve the compact evidence layout */
+@media(min-width:951px){.teams{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+.creative-case{min-width:0}
+.creative-media{border-top:1px solid var(--stroke);padding-top:15px;display:grid;gap:12px}
+.creative-preview{padding:11px 0 0;border-top:1px solid var(--stroke);border-bottom:0}
+.creative-preview summary{font-size:12px;color:var(--pine)}
+.creative-embed{position:relative;aspect-ratio:16 / 9;width:100%;overflow:hidden;background:#e7ebe7;border-radius:12px;margin-top:12px}
+.creative-embed iframe{border:0;position:absolute;width:100%;height:100%;inset:0}
+.creative-note{font-size:11px;color:var(--muted);margin:8px 0 0}
+.creative-case .team-output p strong{color:#214e42}
+@media(max-width:950px){.teams{grid-template-columns:1fr}}
+</style>
+<style>
+/* The video case is always visible above the three existing team cards. */
+.video-feature{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);border:1px solid var(--stroke);border-radius:var(--radius);overflow:hidden;background:var(--paper);margin:24px 0 22px}
+.video-feature-copy{padding:28px 31px}
+.video-feature h3{font:400 30px/1.18 Georgia,serif;letter-spacing:-.03em;margin:10px 0 9px}
+.video-feature-lede{font-size:13px;color:#5c6761;margin:0 0 16px}
+.video-feature .capability-list{margin:0 0 20px}
+.video-feature .main-contribution{font-size:13px;margin:0 0 15px}
+.video-feature-insight{font-size:12px;line-height:1.65;color:#57635d;margin:0 0 15px}
+.video-feature-score{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:#eaf0e9;border-radius:10px;padding:12px 14px}
+.video-feature-score .field-title{width:100%;margin:0}
+.video-feature-score strong{font:400 27px/1 Georgia,serif;color:#295b4e}
+.video-feature-score span:not(.field-title){font-size:11px;color:#52685e}
+.video-source-link{display:inline-block;margin-top:17px;color:var(--pine);font-size:12px;font-weight:800;text-underline-offset:4px}
+.video-feature-media{background:#e6ebe6;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:9px;min-width:0}
+.video-feature-media iframe{width:100%;min-height:280px;aspect-ratio:16/9;border:0;border-radius:10px;background:#d7dfd9}
+.video-feature-media p{font-size:11px;color:#52665a;margin:0;line-height:1.6}
+.video-feature-media a{color:var(--pine);font-weight:750}
+@media(max-width:950px){.video-feature{grid-template-columns:1fr}.video-feature-media iframe{min-height:240px}}
+@media(max-width:700px){.video-feature-copy{padding:22px}.video-feature-media{padding:13px}.video-feature-media iframe{min-height:200px}.video-feature h3{font-size:26px}}
+</style>
+<style>
+/* V3.4: recruiter-first evidence hierarchy; preserve all original source cases */
+html{scroll-padding-top:90px}
+.hero{padding-top:76px;padding-bottom:65px}
+.hero-qualification{margin:19px 0 0;max-width:660px;color:#70776f;font-size:11px;line-height:1.65}
+.hero-note li{line-height:1.55}
+.recruiter-fit{border-top:1px solid #b9c9be;padding-top:64px}
+.fit-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:43px}
+.fit-intro>div{border-top:2px solid var(--pine);background:#e9efea;padding:23px 25px;min-height:140px}
+.fit-intro>div:last-child{border-top-color:var(--sienna);background:#f2ede4}
+.fit-intro strong{font:400 clamp(23px,2.5vw,34px)/1.24 Georgia,serif;letter-spacing:-.027em;color:#25473e}
+.fit-intro p{font-size:13px;color:#47534c;line-height:1.7;margin:0}
+.fit-subtitle{font:400 28px/1.28 Georgia,serif;letter-spacing:-.03em;margin:0 0 20px}
+.fit-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
+.fit-card{background:#fffefa;border:1px solid #d7dfd7;border-top:3px solid var(--pine);border-radius:12px;padding:24px 24px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.fit-card:nth-child(2){border-top-color:var(--sienna)}
+.fit-card:nth-child(3){border-top-color:#708b7a}
+.fit-label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#5c7266;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.fit-label span:last-child{font-weight:650;letter-spacing:0;text-transform:none;color:#83776e}
+.fit-card h4{font:400 24px/1.2 Georgia,serif;letter-spacing:-.026em;margin:5px 0 0;color:#2a3f39}
+.fit-card p{font-size:12px;line-height:1.72;color:#4e5b54;margin:0}
+.fit-card p strong{color:#284f40}
+.fit-result{background:#edf3ed;border-left:3px solid #6a977b;padding:14px;margin-top:auto;display:grid;gap:5px}
+.fit-card:nth-child(2) .fit-result{background:#f4eee7;border-left-color:#b88062}
+.fit-result b{font-size:10px;text-transform:uppercase;letter-spacing:.11em;color:#3a6655}
+.fit-result span{font-size:11px;line-height:1.6;color:#4e6155}
+.fit-card .inline-link{display:inline-block;margin-top:1px}
+.transfer-note{margin-top:20px;display:grid;grid-template-columns:170px 1fr;gap:20px;border-top:1px solid #c9d0c8;padding:21px 0 0}
+.transfer-note p{font-size:13px;line-height:1.76;color:#515b53;max-width:900px;margin:0}
+.proposed-next{border-top:1px solid #d7ded4;padding:12px 0 2px;margin:-4px 0 15px}
+.proposed-next span{display:block;color:#8b604d;font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:800}
+.proposed-next p{margin:5px 0 0;font-size:12px;line-height:1.65;color:#57645b}
+.scope-details{margin-top:13px;border-top:1px solid #e0ded7!important;padding:8px 0 0!important}
+.scope-details:last-child{border-bottom:0!important}
+.scope-details summary{font-size:11px;color:#73776d;font-weight:650;list-style:revert;padding:4px 0;cursor:pointer}
+.scope-details[open]{padding-bottom:8px!important}
+.scope-details p{font-size:11px;line-height:1.7;color:#6c7068;margin:5px 0 7px}
+.evidence-team .scope-details{margin-top:auto}
+@media(max-width:1020px){.fit-cards{grid-template-columns:1fr 1fr}.fit-card:last-child{grid-column:1/-1}.hero{gap:32px}}
+@media(max-width:720px){html{scroll-padding-top:20px}.nav{flex-wrap:wrap;gap:12px}.links{width:100%;overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start;padding-bottom:7px}.links a,.links a:nth-child(2),.links a:nth-child(3),.links a:nth-child(4),.links a:nth-child(5){display:block!important;white-space:nowrap;font-size:11px}.fit-intro,.fit-cards{grid-template-columns:1fr}.fit-card:last-child{grid-column:auto}.fit-card{padding:22px}.fit-card h4{font-size:23px}.transfer-note{grid-template-columns:1fr;gap:7px}.hero{padding-top:42px}.recruiter-fit{padding-top:45px}}
+@media print{.scope-details{display:block}.scope-details p{display:block}.fit-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.fit-card{break-inside:avoid}.recruiter-fit{break-before:auto}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a><div class="topbar"><nav class="wrap nav" aria-label="Main navigation"><a class="signature" href="#top"><strong>HYUNJUNG KWAK</strong><small>Marketing intelligence &amp; strategy</small></a><div class="links"><a href="#fit">Explore work</a><a href="#marketing">Marketing experience</a><a href="#experience">Background</a><a href="#cv">View CV</a><a href="#contact">Contact</a><span class="version">PORTFOLIO / V4.0</span></div></nav></div><main id="main"><header class="wrap hero marketing-hero" id="top"><div><span class="eyebrow">Marketing · Research · Strategy</span><h1>Understand people.<br>Discover opportunities.<br><em>Shape strategy.</em></h1><p class="lead">I combine consumer research, market and competitor intelligence, and product and campaign planning to turn evidence into clearer marketing decisions.</p><div class="actions"><a class="button" href="#fit">Explore my work ↓</a><a class="button secondary" href="#cv">View CV ↗</a></div><p class="hero-qualification">MSc Marketing (Merit), University of Birmingham. UK voluntary marketing internship, independent commercial projects and over four years of paid education experience.</p></div><aside class="evidence-studio" aria-label="Explore three marketing evidence themes"><div class="studio-stack"><div class="studio-base" aria-hidden="true"></div><a class="studio-sheet one" href="#research"><small>01 / Consumer research</small><strong>Understand the customer.</strong><span>UK Gen Z colour cosmetics · interviews and content analysis</span></a><a class="studio-sheet two" href="#independent"><small>02 / Market intelligence</small><strong>Find the opportunity.</strong><span>Retail, category and cross-market comparison</span></a><a class="studio-sheet three" href="#team-projects"><small>03 / Brand &amp; product planning</small><strong>Translate evidence into a proposition ↗</strong></a></div><div class="studio-caption">Interactive evidence cards · Select to explore</div></aside></header>
+<div class="wrap evidence-stats" aria-label="Selected evidence"><div class="evidence-stat"><strong>18</strong><span>UK Gen Z consumer interviews in my MSc dissertation (72%, Distinction)</span></div><div class="evidence-stat"><strong>17</strong><span>UK and South Korean protein products benchmarked in an independent category study</span></div><div class="evidence-stat"><strong>4+ yrs</strong><span>Paid education experience in needs diagnosis, recommendations and follow-up</span></div></div><section class="section wrap marketing-map" id="fit" aria-labelledby="fit-title"><div class="section-heading"><div class="overline">Explore / Marketing capability map</div><div><h2 id="fit-title">Five ways I approach marketing problems.</h2><p>Explore work by the question your team needs to answer. Each case distinguishes my individual contribution, the evidence, the proposed decision and the actual outcome.</p></div></div><div class="track-switch" role="group" aria-label="Role focus"><button type="button" data-track="all" aria-pressed="true">All marketing work</button><button type="button" data-track="insight" aria-pressed="false">Consumer &amp; market insights</button><button type="button" data-track="product" aria-pressed="false">Product &amp; brand planning</button></div><p class="track-hint" id="track-hint" aria-live="polite">All five areas are shown. Choose a focus to highlight relevant work.</p><div class="market-grid"><a class="market-card" data-focus="insight" href="#research"><span class="num">01 / CAPABILITY</span><span class="arrow" aria-hidden="true">↗</span><h3>Consumer &amp; Customer Insights</h3><p>What shapes customer trust, preferences and decisions?</p><span class="case-list">MSc research · SPSS · Gioia · What Is Home?</span></a><a class="market-card" data-focus="insight product" href="#independent"><span class="num">02 / CAPABILITY</span><span class="arrow" aria-hidden="true">↗</span><h3>Market &amp; Competitive Intelligence</h3><p>Where are the opportunities, gaps and competitive differences?</p><span class="case-list">Lidl GB · FitFlop UK · Myprotein</span></a><a class="market-card" data-focus="product" href="#team-projects"><span class="num">03 / CAPABILITY</span><span class="arrow" aria-hidden="true">↗</span><h3>Brand &amp; Product Strategy</h3><p>How might a proposition create relevant customer value?</p><span class="case-list">MODCASE · Innisfree · L’Oréal · Myprotein</span></a><a class="market-card" data-focus="insight product" href="#marketing"><span class="num">04 / CAPABILITY</span><span class="arrow" aria-hidden="true">↗</span><h3>Marketing &amp; Campaign Planning</h3><p>How can audience evidence inform a clear message?</p><span class="case-list">Pathfinder · Digital Artefact · IBM Green AI</span></a><a class="market-card" data-focus="insight" href="#professional"><span class="num">05 / CAPABILITY</span><span class="arrow" aria-hidden="true">↗</span><h3>Customer Understanding &amp; Decision Support</h3><p>How can feedback and performance evidence inform tailored action?</p><span class="case-list">Lingua · Kookje · Paid education experience</span></a></div><div class="transfer-note"><span class="field-title">What connects the work</span><p>My marketing internship, research and self-directed projects extend a professional habit developed in education: diagnose a need, explain the evidence, recommend a tailored action and review what happens next. These are different experiences, not a claim of four years in marketing employment.</p></div></section><section class="section secondary-bg" id="marketing" aria-labelledby="marketing-title"><div class="wrap"><div class="section-heading"><div class="overline">01 / Marketing experience</div><div><h2 id="marketing-title">Audience insight and campaign planning.</h2><p>UK voluntary marketing work, assessed digital marketing and a team competition. Planned concepts and actual deliverables are distinguished.</p></div></div><div class="role-stack"><article class="role-case" id="pathfinder">
+  <div class="role-identity">
+    <span class="case-index">01</span>
+    <span class="case-kind">UK voluntary internship</span>
+    <h3>The Pathfinder Organisation CIC</h3>
+    <p class="role-context">Marketing Intern (Voluntary)<br>February–May 2026</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Audience research</span><span>Insight translation</span><span>Stakeholder communication</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Independently authored a UK audience report showing why broad “Pathfinder” search interest could not reliably identify prospective international students, then proposed more precise messaging for content planning with the founder.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Reviewed UK Google Trends (2021–2026) and the organisation’s social/brand content.</li><li>Identified overlap between “Pathfinder” searches and unrelated gaming and automotive topics.</li><li>Recommended audience-specific search terms and a three-colour storytelling framework for connection, adaptation and opportunity.</li><li>Co-planned Instagram feed concepts with the founder after presenting the research.</li></ul>
+    </div>
+    <div class="interpretive"><span class="field-title">Specific finding and recommendation</span><p><strong>Broad brand search interest was ambiguous.</strong> Unrelated meanings made it unsuitable as a direct measure of the intended student audience. I recommended international-student-specific terms to inform content planning.</p><small>Research diagnosis and proposed messaging; no audience conversion uplift measured.</small></div><div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Audience report written and submitted. Founder and Marketing Manager feedback was positive; content concepts informed planning but were not launched during the internship.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>No follower, reach, traffic or commercial uplift is claimed. The separate “What Is Home?” interviews appear below.</p></details>
+  </div>
+</article></div><article class="video-feature" id="ai-digital-video" aria-labelledby="video-project-title">
+  <div class="video-feature-copy">
+    <span class="case-kind">University of Birmingham · MSc group coursework · 2026</span>
+    <h3 id="video-project-title">AI-Assisted Retail Video</h3>
+    <p class="video-feature-lede">From an original retail concept to an AI-assisted group film.</p>
+    <div class="capability-list compact"><span>AI-assisted visuals</span><span>Image-to-video</span><span>Video editing</span></div>
+    <span class="field-title">My contribution</span>
+    <p class="main-contribution">Contributed AI-generated visuals, image-to-video production and final editing, while helping coordinate the intended brand story.</p>
+    <p class="video-feature-insight"><strong>What I learnt:</strong> Keeping visuals consistent from scene to scene and controlling object movement were harder than creating a single convincing image.</p>
+    <div class="video-feature-score"><span class="field-title">Group assessment</span><strong>91/100</strong><span>for the group artefact, not an individual AI-production grade</span></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>Academic group coursework, not paid professional AI/video production.</p></details>
+    <a class="video-source-link" href="https://www.linkedin.com/posts/hyunjung-kwak-21964b386_group-assignment-for-digital-artefact-ugcPost-7434254320335859712-yC92" target="_blank" rel="noopener noreferrer">▶ Watch original video on LinkedIn ↗</a>
+  </div>
+  <div class="video-feature-media">
+    <iframe title="Original MSc AI-assisted retail video, posted on LinkedIn" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7434254320335859712" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p>Original group video preview. If LinkedIn blocks playback, use the <a href="https://www.linkedin.com/posts/hyunjung-kwak-21964b386_group-assignment-for-digital-artefact-ugcPost-7434254320335859712-yC92" target="_blank" rel="noopener noreferrer">direct video link</a>.</p>
+  </div>
+</article><div class="teams" style="grid-template-columns:1fr"><article class="team evidence-team" id="ibm">
+  <span class="case-kind">CIM The Pitch · Team competition, 2026</span><h3>IBM Green AI</h3>
+  <span class="field-title">Core capabilities</span><div class="capability-list compact"><span>Risk assessment</span><span>SMART measures</span><span>Practical planning</span></div>
+  <span class="field-title">Main contribution</span><p class="main-contribution">Personally drafted risk/SMART-related material and contributed ideas for workshops, smaller-organisation participation and proposed budget allocation.</p>
+  <details><summary>What I specifically did</summary><ul class="work-list"><li>Contributed ways to make another teammate’s strategy more practical.</li><li>Participated in team discussion and revision of risk, measurement and engagement activities.</li></ul></details>
+  <div class="team-output"><span class="field-title">Team output / status</span><p>Team-produced proposal with a £400,000 Year-One engagement/campaign budget.</p></div>
+  <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>The budget was not spent; workshops were not evidenced as delivered. Individual ownership of all financial allocations is not claimed.</p></details>
+</article></div></div></section>
+<section class="section wrap" id="research" aria-labelledby="research-title"><div class="section-heading"><div class="overline">02 / Consumer &amp; customer insights</div><div><h2 id="research-title">Understand the people behind the data.</h2><p>Original research and separate academic assessments, alongside a distinct international-student interview project.</p></div></div><div class="role-stack"><article class="role-case" id="msc-research">
+  <div class="role-identity">
+    <span class="case-index">07</span>
+    <span class="case-kind">University research · 2026</span>
+    <h3>University of Birmingham</h3>
+    <p class="role-context">MSc Marketing consumer research<br>Academic study and separate coursework</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Qualitative research</span><span>Thematic analysis</span><span>Quantitative interpretation</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Investigated how UK Gen Z cosmetics consumers understand credibility and trust in branded short-form video content, using an original interview study and brand-video analysis.</p></div>
+    <div class="case-block"><span class="field-title">Three distinct research activities</span>
+      <div class="research-streams">
+        <div class="research-stream"><div class="research-stream-title"><b>01 · MSc consumer study</b><span>Dissertation · 72% (Distinction)</span></div><p>Conducted 18 in-depth interviews with UK Gen Z colour-cosmetics consumers and analysed 10 brand-published short-form videos to explore credibility and trust.</p></div>
+        <div class="research-stream"><div class="research-stream-title"><b>02 · Quantitative Data Analysis</b><span>80% coursework mark</span></div><p>Analysed a separate 917-respondent dataset in SPSS using recoding, cross-tabulation, chi-square/Cramér’s V and multiple regression; considered model specification and causal limits.</p></div>
+        <div class="research-stream"><div class="research-stream-title"><b>03 · Qualitative Data Analysis</b><span>74% · highest mark in assessment</span></div><p>Coded 10 interview transcripts in a separate assessment using deductive thematic analysis and a Gioia-based structure.</p></div>
+      </div>
+    </div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Completed the original MSc consumer research and separate assessed quantitative and qualitative analyses.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>Academic work, not employment or commissioned client research. The three research activities use separate evidence bases; the 917-respondent coursework dataset is not the MSc interview sample.</p></details>
+  </div>
+</article>
+<article class="role-case" id="what-is-home">
+  <div class="role-identity">
+    <span class="case-index">08</span>
+    <span class="case-kind">Separate voluntary-internship research project</span>
+    <h3>What Is Home?</h3>
+    <p class="role-context">The Pathfinder Organisation CIC<br>International-student qualitative research · 2026</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>In-person interviewing</span><span>Theme synthesis</span><span>Audience empathy</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Conducted face-to-face interviews with international students to understand differences and commonalities in what the idea of home meant to them.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Personally interviewed at least 10 international students in person.</li><li>Compared differing answers and identified emotional safety as a recurring shared theme.</li><li>Synthesised the qualitative evidence separately from the Pathfinder brand-search report.</li></ul>
+    </div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>A qualitative recurring theme and interview-based research evidence for the project.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>A small qualitative project sample; not a statistically representative measure of all international students.</p></details>
+  </div>
+</article></div></section>
+<section class="section secondary-bg" id="independent" aria-labelledby="independent-title"><div class="wrap"><div class="section-heading"><div class="overline">03 / Market &amp; competitive intelligence</div><div><h2 id="independent-title">Identify where the opportunity might be.</h2><p>Independent retail and category studies, not client commissions. Market comparisons inform questions and proposals rather than verified sales impact.</p></div></div><div class="role-stack"><article class="role-case" id="lidl">
+  <div class="role-identity">
+    <span class="case-index">05</span>
+    <span class="case-kind">Independent market portfolio · Oct 2026</span>
+    <h3>Lidl GB</h3>
+    <p class="role-context">Self-initiated Power BI analysis<br>Not employment or commissioned brand work</p>
+    <div class="role-link"><a class="inline-link" href="https://lnkd.in/p/enpx8eei" target="_blank" rel="noopener noreferrer">See original Lidl portfolio ↗</a></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Market & competitor analysis</span><span>KPI selection</span><span>Power BI / DAX</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Independently selected analytical questions and KPI comparisons, then built a Power BI dashboard to examine Lidl’s position in the UK grocery market.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Used publicly available UK grocery-market evidence with Excel, Power Query, Power BI and DAX.</li><li>Compared Lidl with Tesco, Sainsbury’s and Aldi, treating market share, competitor gaps, switching indicators and planned expansion as different signals.</li><li>Used a retailer-share snapshot for the 12 weeks ending 17 May 2026 and checked reporting periods and market definitions before comparison.</li><li>Distinguished percentage-point share differences from relative percentage growth.</li></ul>
+    </div>
+    <div class="interpretive"><span class="field-title">Analytical judgement</span><p><strong>Share is not the same as cause.</strong> A point-in-time share comparison does not on its own explain switching behaviour or the effect of proposed store openings. I kept these questions separate rather than presenting one metric as a growth explanation.</p><small>Reasoning from the analysis design, not a verified Lidl business outcome.</small></div><div class="proposed-next"><span>Possible next analysis · not completed</span><p>Match retailer share with switching evidence for comparable periods before drawing a conclusion about growth drivers or store expansion.</p></div><div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Completed an independently designed analytical dashboard and comparison framework.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>No internal Lidl data, client engagement, implemented recommendation or verified sales uplift.</p></details>
+  </div>
+</article>
+<article class="role-case" id="fitflop">
+  <div class="role-identity">
+    <span class="case-index">06</span>
+    <span class="case-kind">Independent market portfolio · Oct 2026</span>
+    <h3>FitFlop UK</h3>
+    <p class="role-context">Self-initiated Power BI analysis<br>Not employment or commissioned brand work</p>
+    <div class="role-link"><a class="inline-link" href="https://lnkd.in/p/eTghxzqN" target="_blank" rel="noopener noreferrer">See original FitFlop portfolio ↗</a></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Brand & competitor analysis</span><span>Search-interest interpretation</span><span>Data storytelling</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Designed two Power BI pages examining public product/pricing information alongside five-year UK Google Trends relative search-interest indices across competitors.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Selected the comparison questions, measures and narrative emphasis independently.</li><li>Structured Page 1 around public product/pricing comparisons and Page 2 around UK competitor brand-search interest over the same five-year Google Trends window.</li><li>Treated Google Trends values as relative indices (0–100), not sales or customer volumes; documented the portfolio’s use of 0.5 when the source reported “&lt;1”.</li></ul>
+    </div>
+    <div class="interpretive"><span class="field-title">Analytical judgement</span><p><strong>Search visibility is not sales.</strong> Public price/product differences and relative search-interest indices can frame a positioning question, but they cannot establish conversion, revenue or why consumers prefer a brand.</p><small>A defensible interpretation limit; no unverified competitor-performance finding added.</small></div><div class="proposed-next"><span>Possible next evidence · not collected</span><p>Add purchase, conversion or consumer-preference evidence before translating a search-interest comparison into an investment recommendation.</p></div><div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Two-page independent Power BI portfolio presenting the comparisons and their interpretive limits.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>No private company data, validated brand sales numbers, conversion figures or proven commercial outcome.</p></details>
+  </div>
+</article>
+<article class="role-case" id="myprotein">
+  <div class="role-identity">
+    <span class="case-index">04</span>
+    <span class="case-kind">Independent category strategy case · Nov 2026</span>
+    <h3>Myprotein | The Texture Hypothesis</h3>
+    <p class="role-context">Self-initiated cross-market category research<br>Not commissioned, sponsored or endorsed by THG or Myprotein</p>
+    <div class="role-link"><a class="inline-link" href="../myprotein-texture-hypothesis/">Explore the full interactive case study ↗</a></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Category &amp; product strategy</span><span>Cross-market desk research</span><span>Commercial test design</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Independently framed an untested texture-led protein proposition, compared a purposive set of 17 Korean and UK product references, and developed a staged evidence plan for a potential UK pilot.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list">
+        <li>Reviewed a selected register of 10 Korean and seven UK protein products, keeping variant-level evidence separate from broader product-family descriptions.</li>
+        <li>Used public THG disclosures to frame the business context without treating segment revenue or branded unit growth as evidence of UK demand for a new texture.</li>
+        <li>Proposed a matched smooth-base versus inclusion-added sensory test, followed by paid-trial, repeat-demand and contribution-margin checks.</li>
+      </ul>
+    </div>
+    <div class="interpretive"><span class="field-title">Analytical judgement</span><p><strong>A product difference is not proven demand.</strong> Korean texture references make a UK proposition testable, but a selected product comparison cannot establish consumer preference, incremental demand or commercial viability.</p><small>Independent hypothesis and research design, not a validated market result.</small></div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Published an independent interactive category case study with product evidence, explicit coverage limitations, falsifiable hypotheses and illustrative commercial sensitivity checks.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>No UK consumer test, commissioned brand project, private THG data, product launch, verified sales uplift or company endorsement. Financial scenarios are illustrative, not forecasts.</p></details>
+  </div>
+</article></div><p class="source-inline-note"><strong>Original project evidence:</strong> Use the portfolio links in each case. The <a href="../v2/#lidl">V2 interactive retail dashboard</a> is a separate illustration with hypothetical values, not a reproduction of Lidl’s source dataset. No unverified Lidl or FitFlop source chart is embedded here.</p></div></section>
+<section class="section wrap" id="team-projects" aria-labelledby="team-projects-title"><div class="section-heading"><div class="overline">04 / Brand &amp; product strategy</div><div><h2 id="team-projects-title">From a customer problem to a proposition.</h2><p>An individually developed commercial concept and separate team contributions. The Myprotein category hypothesis also informs this capability.</p></div></div><div class="role-stack"><article class="role-case" id="modcase">
+  <div class="role-identity">
+    <span class="case-index">09</span>
+    <span class="case-kind">Independent academic commercial project</span>
+    <h3>MODCASE</h3>
+    <p class="role-context">University of Birmingham IEC<br>Self-developed modular travel-storage concept · 2026</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Commercial problem solving</span><span>Competitor review</span><span>Business model design</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Personally developed a modular travel-storage concept from the initial customer problem through competitor research, differentiation and a proposed commercial model.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Reviewed competing travel products already listed on multiple online retail platforms.</li><li>Compared feature-level differentiation with a genuine reason customers might purchase.</li><li>Developed a proposed customer journey and revenue routes covering B2C product sales, modular add-ons and potential B2B customers.</li><li>Built the conceptual commercial proposal without claiming a market launch.</li></ul>
+    </div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Completed an independent university concept and proposed business model.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>Revenue mix was hypothetical, with no verified sales, user validation, partnership agreements or realised commercial outcome.</p></details>
+  </div>
+</article></div><div class="transfer-note"><a class="inline-link" href="#myprotein">Related cross-market product study: Myprotein ↗</a></div><div class="teams"><article class="team evidence-team" id="innisfree">
+  <span class="case-kind">Brand strategy project · 2026</span><h3>Innisfree / Global Gen Z</h3>
+  <span class="field-title">Core capabilities</span><div class="capability-list compact"><span>Brand positioning</span><span>Cross-market thinking</span><span>Consumer perspective</span></div>
+  <span class="field-title">Main contribution</span><p class="main-contribution">Proposed Innisfree as the focus and contributed ideas about Korean-versus-overseas positioning and everyday UV-protection messages.</p>
+  <details><summary>What I specifically did</summary><ul class="work-list"><li>Brought first-hand experience with the brand to the concept discussion.</li><li>Raised global/local range and sun-care messaging considerations for the team’s proposal.</li></ul></details>
+  <div class="team-output"><span class="field-title">Team output / status</span><p>Team brand-strategy proposal exploring global Gen Z positioning and messaging.</p></div>
+  <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>Cross-country behaviour differences were hypotheses, not representative findings; official competition designation remains unconfirmed.</p></details>
+</article><article class="team evidence-team" id="scentify">
+  <span class="case-kind">L’Oréal Brandstorm · Team competition, 2026</span><h3>L’Oréal SCENTIFY</h3>
+  <span class="field-title">Core capabilities</span><div class="capability-list compact"><span>Consumer value</span><span>Personalisation</span><span>Cross-market considerations</span></div>
+  <span class="field-title">Main contribution</span><p class="main-contribution">Contributed consumer-centred personalised fragrance ideas involving skin/scent differences and cultural context during the team’s concept discussions.</p>
+  <details><summary>What I specifically did</summary><ul class="work-list"><li>Helped develop ideas for a more individually relevant fragrance proposition.</li><li>Considered how customer preferences and geographical context might affect the value proposition.</li></ul></details>
+  <div class="team-output"><span class="field-title">Team output / status</span><p>A team-developed AR/AI fragrance concept with proposed targets and commercial assumptions.</p></div>
+  <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>No individual financial LTV calculation, KPI ownership, product launch or actual commercial results are claimed.</p></details>
+</article></div></section>
+<section class="section secondary-bg" id="professional" aria-labelledby="professional-title"><div class="wrap"><div class="section-heading"><div class="overline">05 / Transferable professional experience</div><div><h2 id="professional-title">Customer understanding and decision support.</h2><p>Paid education roles. The transferable evidence is needs diagnosis, performance interpretation, communication and follow-up, not previous marketing job titles.</p></div></div><div class="role-stack"><article class="role-case" id="lingua">
+  <div class="role-identity">
+    <span class="case-index">02</span>
+    <span class="case-kind">Paid professional employment</span>
+    <h3>Lingua Language Institute</h3>
+    <p class="role-context">Teacher, Faculty Affairs Office<br>October 2021–February 2025 · South Korea</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>Performance diagnosis</span><span>Stakeholder communication</span><span>Progress follow-up</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Used learner-performance evidence to identify recurring problems, recommend tailored action and explain progress to learners, families and teaching teams.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Compared current and historical exam results, class averages, learning records and question-level errors.</li><li>Explained identified learning gaps and next steps during learner/family progress consultations.</li><li>Reviewed later exam performance to track whether gaps persisted and where further support was needed.</li><li>Managed approximately 50 assigned learners/families and coordinated with teaching and administrative colleagues.</li></ul>
+    </div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>Approximately 95–100% retention observed within the assigned learner/family portfolio.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>Retention refers only to the candidate’s assigned portfolio, not the whole institute; no causal impact on retention is established.</p></details>
+  </div>
+</article>
+<article class="role-case" id="kookje">
+  <div class="role-identity">
+    <span class="case-index">03</span>
+    <span class="case-kind">Paid professional employment</span>
+    <h3>Kookje Foreign Language Institute</h3>
+    <p class="role-context">Teacher, Faculty Affairs Office<br>August 2020–September 2021 · South Korea</p>
+    <div class="role-link"></div>
+  </div>
+  <div class="role-content">
+    <div class="case-block"><span class="field-title">Core capabilities</span>
+      <div class="capability-list"><span>KPI reporting</span><span>Performance analysis</span><span>Recommendation communication</span></div>
+    </div>
+    <div class="case-block"><span class="field-title">Main contribution</span><p class="main-contribution">Analysed learning-performance patterns and feedback to prepare KPI-related reporting and communicate potential next steps to management and stakeholders.</p></div>
+    <div class="case-block"><span class="field-title">What I specifically did</span>
+      <ul class="work-list"><li>Reviewed monthly performance evidence, earlier results, feedback and question-level errors.</li><li>Prepared performance/KPI reporting and communicated findings and recommendations to senior management and clients.</li><li>Supported enrolment consultations and performance-improvement recommendations.</li></ul>
+    </div>
+    <div class="outcome-panel"><span class="field-title">Output / observed outcome</span><p>New enrolments in the assigned area increased by approximately 15% over a one-year period.</p></div>
+    <details class="scope-details"><summary>Evidence scope &amp; limitations</summary><p>The increase is an area-level observation, not a company-wide result or proof that the candidate individually caused the change.</p></details>
+  </div>
+</article></div><div class="method-footnote"><strong>Additional verified cross-role method:</strong> structured individual learner evidence by Reading, Listening, Speaking, Writing and learning chapter to identify different gaps within shared classes and inform parent consultations. The exact employer association of this method is still to be confirmed, so it is not assigned to Lingua or Kookje above.</div></div></section>
+<section class="section wrap" id="approach">
+    <div class="section-heading"><div class="overline">06 / How I work</div><div><h2>Marketing decisions start with a clear question.</h2><p>My preferred working rhythm is clear ownership, independent exploration, early alignment and structured stakeholder discussion.</p></div></div>
+    <div class="process">
+      <div class="phase"><span>01</span><h3>Define</h3><p>Specify the decision, population, measure and constraints.</p></div>
+      <div class="phase"><span>02</span><h3>Compare</h3><p>Review sources, segments, time periods and definitions.</p></div>
+      <div class="phase"><span>03</span><h3>Diagnose</h3><p>Identify recurring patterns and rival explanations.</p></div>
+      <div class="phase"><span>04</span><h3>Communicate</h3><p>Translate findings into a specific recommendation.</p></div>
+      <div class="phase"><span>05</span><h3>Follow up</h3><p>Differentiate observed results from what still needs testing.</p></div>
+    </div>
+  </section>
+<section class="section secondary-bg" id="experience"><div class="wrap">
+    <div class="section-heading"><div class="overline">07 / Background &amp; qualifications</div><div><h2>Transparent chronology and skills.</h2><p>Employment dates and official titles are retained; portfolio and coursework projects appear above under separate labels.</p></div></div>
+    <div class="career"><div><span class="eyebrow">Employment & internship</span><div class="timeline">
+      <div class="job"><b>The Pathfinder Organisation CIC · Marketing Intern (Voluntary)</b><time datetime="2026-02">Feb–May 2026 · United Kingdom</time></div>
+      <div class="job"><b>Lingua Language Institute · Teacher, Faculty Affairs Office</b><time datetime="2021-10">Oct 2021–Feb 2025 · South Korea</time></div>
+      <div class="job"><b>Kookje Foreign Language Institute · Teacher, Faculty Affairs Office</b><time datetime="2020-08">Aug 2020–Sep 2021 · South Korea</time></div>
+    </div></div>
+    <aside class="academic-note"><h3>Education & tools</h3><p><strong>University of Birmingham</strong><br>MSc Marketing (2025–2026) · Merit<br>Dissertation: Distinction (72%)</p><p><strong>Busan University of Foreign Studies</strong><br>BA English (2017–2019)</p>
+      <div class="course"><span class="eyebrow">Demonstrated tools</span><ul><li>Power BI / Power Query / DAX: independent market portfolios</li><li>SPSS: quantitative MSc coursework</li><li>Excel, Google Trends and desk/competitor research</li></ul></div>
+      <div class="course"><span class="eyebrow">Certifications & training</span><p>Brand Identity and Strategy · IE Business School (Oct 2026); Google Analytics Certification · Google (Oct 2026); Harnessing the Power of Data with Power BI · Microsoft (Oct 2026); Preparing Data for Analysis with Microsoft Excel · Microsoft (Sep 2026).</p><p>Retail Marketing Strategy · University of Pennsylvania (Sep 2025); Foundations of Digital Marketing and E-commerce · Google (Feb 2026).</p><p>Tool proficiency is described only within verified project or coursework scope.</p></div>
+    </aside></div>
+    
+  </div></section><section class="section secondary-bg" id="cv" aria-labelledby="cv-title"><div class="wrap"><div class="section-heading"><div class="overline">08 / CV</div><div><h2 id="cv-title">A career profile backed by evidence.</h2><p>Two role-focused views of the same experience. Each linked project opens the supporting case. Print the selected view to save a PDF.</p></div></div><div class="cv-shell"><div class="cv-controls"><div class="track-switch" role="group" aria-label="CV focus"><button type="button" data-cv="insight" aria-pressed="true">Marketing &amp; insights</button><button type="button" data-cv="product" aria-pressed="false">Product &amp; brand planning</button></div><button type="button" class="print-button" id="print-cv">Print / Save PDF</button></div><div class="cv-sheet" id="cv-insight"><h3>HYUNJUNG KWAK</h3><p class="cv-sub">Customer &amp; Consumer Insights | Market Intelligence | Decision Support</p><p>MSc Marketing (Merit). Consumer research, market analysis and evidence-led recommendations, supported by a UK voluntary marketing internship and paid education experience.</p><h4>Professional experience &amp; voluntary internship</h4><p class="cv-role"><a href="#pathfinder">The Pathfinder Organisation CIC</a> · Marketing Intern (Voluntary)</p><p class="cv-date">February–May 2026 · UK</p><ul><li>Independently authored an audience-insight report using UK Google Trends (2021–2026) and brand-content review; identified ambiguous brand-search intent and proposed targeted international-student keywords.</li><li>Co-planned Instagram concepts with the founder using a three-colour narrative framework; positive internal feedback, not launched during the internship.</li><li>Conducted at least 10 face-to-face international-student interviews for the separate “What Is Home?” project.</li></ul><p class="cv-role"><a href="#lingua">Lingua Language Institute</a> · Teacher, Faculty Affairs Office</p><p class="cv-date">October 2021–February 2025 · South Korea</p><ul><li>Diagnosed recurring learning gaps from assessments, class averages and question-level errors; communicated tailored recommendations and reviewed later results.</li><li>Managed approximately 50 assigned learner/family relationships across 22 proficiency levels; observed 95–100% retention in the assigned portfolio, without a causal claim.</li></ul><p class="cv-role"><a href="#kookje">Kookje Foreign Language Institute</a> · Teacher, Faculty Affairs Office</p><p class="cv-date">August 2020–September 2021 · South Korea</p><ul><li>Prepared KPI-based reporting and recommendations for senior management and clients. The assigned area recorded approximately 15% new-enrolment growth over one year; individual causality is not established.</li></ul><h4>Independent market &amp; category projects · 2026</h4><ul><li><a href="#lidl">Lidl GB</a>: Power BI market comparison using public UK grocery data, Excel, Power Query and DAX; market share, competitor gaps, switching and expansion.</li><li><a href="#fitflop">FitFlop UK</a>: two Power BI pages comparing public product/pricing data and five-year UK Google Trends relative search interest, not sales.</li><li><a href="#myprotein">Myprotein</a>: benchmarked 17 UK/Korean protein products, developed a texture hypothesis and proposed consumer tests; not validated demand.</li></ul><h4>Research &amp; marketing projects · 2026</h4><ul><li><a href="#msc-research">MSc dissertation (72%, Distinction)</a>: 18 UK Gen Z colour-cosmetics interviews and 10 brand-published short-form videos; trust and credibility.</li><li>Separate quantitative coursework (80%): 917-respondent SPSS dataset; cross-tabulation, chi-square/Cramér’s V and multiple regression.</li><li>Separate qualitative coursework (74%, highest mark in assessment): Gioia-based coding of 10 interview transcripts.</li><li><a href="#ai-digital-video">Digital Artefact</a>: AI-assisted retail video, group coursework 91/100; contributed visuals, coordination and editing.</li><li><a href="#ibm">IBM Green AI</a>: drafted risk and SMART-measure material and contributed engagement and budget ideas to a team proposal, not a delivered campaign.</li></ul><h4>Education</h4><p>University of Birmingham · MSc Marketing (Merit), 2025–2026<br>Busan University of Foreign Studies · BA English, 2017–2019</p><h4>Tools &amp; professional development</h4><p>Power BI, Power Query, DAX, Excel (independent projects); SPSS (coursework); Google Trends; AI-assisted digital production. Korean (native); English (professional working proficiency).</p><p>Brand Identity and Strategy (IE Business School); Google Analytics Certification; Microsoft Power BI and Excel training; Retail Marketing Strategy (University of Pennsylvania); Google Digital Marketing and E-commerce foundations.</p></div><div class="cv-sheet" id="cv-product" hidden><h3>HYUNJUNG KWAK</h3><p class="cv-sub">Global Brand &amp; Product Planning | Market &amp; Consumer Insights</p><p>MSc Marketing (Merit). Cross-market category research, consumer understanding and product proposition development, supported by audience insight and stakeholder communication experience.</p><h4>Professional experience &amp; voluntary internship</h4><p class="cv-role"><a href="#pathfinder">The Pathfinder Organisation CIC</a> · Marketing Intern (Voluntary)</p><p class="cv-date">February–May 2026 · UK</p><ul><li>Independently authored an audience-insight report using UK Google Trends (2021–2026) and brand-content review; identified ambiguous brand-search intent and proposed targeted international-student keywords.</li><li>Co-planned Instagram concepts with the founder using a three-colour narrative framework; positive internal feedback, not launched during the internship.</li><li>Conducted at least 10 face-to-face international-student interviews for the separate “What Is Home?” project.</li></ul><p class="cv-role"><a href="#lingua">Lingua Language Institute</a> · Teacher, Faculty Affairs Office</p><p class="cv-date">October 2021–February 2025 · South Korea</p><ul><li>Diagnosed recurring learning gaps from assessments, class averages and question-level errors; communicated tailored recommendations and reviewed later results.</li><li>Managed approximately 50 assigned learner/family relationships across 22 proficiency levels; observed 95–100% retention in the assigned portfolio, without a causal claim.</li></ul><p class="cv-role"><a href="#kookje">Kookje Foreign Language Institute</a> · Teacher, Faculty Affairs Office</p><p class="cv-date">August 2020–September 2021 · South Korea</p><ul><li>Prepared KPI-based reporting and recommendations for senior management and clients. The assigned area recorded approximately 15% new-enrolment growth over one year; individual causality is not established.</li></ul><h4>Product &amp; brand planning projects · 2026</h4><ul><li><a href="#modcase">MODCASE</a> (independent academic concept): competitor review, differentiation, customer journey and proposed B2C, add-on and B2B revenue routes.</li><li><a href="#myprotein">Myprotein</a> (independent category study): 17 product references across UK and Korea, texture hypothesis and proposed staged testing.</li><li><a href="#innisfree">Innisfree</a> (team project): proposed brand selection and contributed Korean-versus-international positioning and UV-protection ideas.</li><li><a href="#scentify">L’Oréal SCENTIFY</a> (team competition): contributed consumer-value and personalised fragrance ideas.</li></ul><h4>Research &amp; marketing projects · 2026</h4><ul><li><a href="#msc-research">MSc dissertation (72%, Distinction)</a>: 18 UK Gen Z colour-cosmetics interviews and 10 brand-published short-form videos; trust and credibility.</li><li>Separate quantitative coursework (80%): 917-respondent SPSS dataset; cross-tabulation, chi-square/Cramér’s V and multiple regression.</li><li>Separate qualitative coursework (74%, highest mark in assessment): Gioia-based coding of 10 interview transcripts.</li><li><a href="#ai-digital-video">Digital Artefact</a>: AI-assisted retail video, group coursework 91/100; contributed visuals, coordination and editing.</li><li><a href="#ibm">IBM Green AI</a>: drafted risk and SMART-measure material and contributed engagement and budget ideas to a team proposal, not a delivered campaign.</li></ul><h4>Education</h4><p>University of Birmingham · MSc Marketing (Merit), 2025–2026<br>Busan University of Foreign Studies · BA English, 2017–2019</p><h4>Tools &amp; professional development</h4><p>Power BI, Power Query, DAX, Excel (independent projects); SPSS (coursework); Google Trends; AI-assisted digital production. Korean (native); English (professional working proficiency).</p><p>Brand Identity and Strategy (IE Business School); Google Analytics Certification; Microsoft Power BI and Excel training; Retail Marketing Strategy (University of Pennsylvania); Google Digital Marketing and E-commerce foundations.</p></div><p class="cv-disclosure">Public web CV summaries, not the original application documents. Personal contact details and visa particulars are omitted; work permission is subject to the relevant country’s rules. Full application CV available separately. Portfolio: layune.github.io/hyunjung-portfolio/v4.0/</p></div></div></section><section class="contact" id="contact"><div class="wrap contact-inner"><div><span class="eyebrow" style="color:#c7e2d5">09 / Connect</span><h2>Let’s talk about the marketing question behind the evidence.</h2><p>Open to early-career marketing insights, consumer research, market intelligence, category, brand and product planning opportunities in the UK, South Korea and Singapore. UK and Singapore work permission is subject to the relevant immigration requirements. I welcome questions about the evidence behind these cases.</p></div><a class="button" href="https://www.linkedin.com/posts/hyunjung-kwak-21964b386_group-assignment-for-digital-artefact-ugcPost-7434254320335859712-yC92" target="_blank" rel="noopener noreferrer">View my original LinkedIn work ↗</a></div></section></main><footer class="wrap footer"><span>© 2026 HyunJung Kwak · Marketing Intelligence &amp; Strategy Portfolio · V4.0 · 5 Dec 2026</span><span>Independent brand projects are not client commissions. <a href="../v3.4/">V3.4</a> · <a href="../v3.3/">V3.3</a> · <a href="../v3.2/">V3.2</a> · <a href="#top">Back to top ↑</a></span></footer><script>
+(function(){
+ const tracks=document.querySelectorAll('[data-track]');
+ const cards=document.querySelectorAll('[data-focus]');
+ tracks.forEach(function(b){b.addEventListener('click',function(){const t=b.dataset.track;tracks.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});cards.forEach(function(c){c.classList.toggle('featured',t!=='all'&&c.dataset.focus.split(' ').includes(t))});document.getElementById('track-hint').textContent=t==='all'?'All five areas are shown. Choose a focus to highlight relevant work.':t==='insight'?'Highlighted: consumer research, market intelligence, marketing planning and customer decision support.':'Highlighted: category research, product and brand strategy, and marketing planning.';});});
+ const cvButtons=document.querySelectorAll('[data-cv]');
+ cvButtons.forEach(function(b){b.addEventListener('click',function(){cvButtons.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.getElementById('cv-insight').hidden=b.dataset.cv!=='insight';document.getElementById('cv-product').hidden=b.dataset.cv!=='product';});});
+ document.getElementById('print-cv').addEventListener('click',function(){document.body.classList.add('print-cv');window.print();document.body.classList.remove('print-cv');});
+ window.addEventListener('afterprint',function(){document.body.classList.remove('print-cv')});
+ const studio=document.querySelector('.evidence-studio'),stack=document.querySelector('.studio-stack');
+ if(window.matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){studio.addEventListener('pointermove',function(e){const q=studio.getBoundingClientRect();stack.style.setProperty('--ry',((e.clientX-q.left)/q.width-.5)*12+'deg');stack.style.setProperty('--rx',((e.clientY-q.top)/q.height-.5)*-12+'deg')});studio.addEventListener('pointerleave',function(){stack.style.setProperty('--ry','0deg');stack.style.setProperty('--rx','0deg')});}
+})();
+</script></body></html>
